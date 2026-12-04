@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+  direction: rtl;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:"A Iranian Sans", sans-serif;
+  background-color: #FFF7E9;
+  color: #563B2D;
+}
+#root{
+  min-height: 100vh;
+  src:url(./assets/font/A-Iranian-Sans/);
+}
+
+/* fonts */
+@font-face {
+    font-family: "A Iranian Sans";
+    src: url("./assets/font/A-Iranian-Sans/AIranianSans.woff2") format("woff2"),
+         url("./assets/font/A-Iranian-Sans/AIranianSans.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
