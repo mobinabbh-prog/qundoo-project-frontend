@@ -1,6 +1,12 @@
+import { Container } from "lucide-react";
+import "./App.css"
+import Header from "./component/Header/Header";
+
 function App() {
     return (
-        <p>hi</p>
+         <div className="container">
+            <Header />
+        </div>
     );
 }
 
