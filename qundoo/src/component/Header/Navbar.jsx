@@ -1,8 +1,11 @@
+import { useState } from "react";
+import { FiSearch } from "react-icons/fi";
 import "./Navbar.css";
 import logo from "../../assets/images/logo.png";
-import { FiSearch } from "react-icons/fi";
 
 function Navbar() {
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
+
   return (
     <section id="navbar">
       <nav>
@@ -10,6 +13,7 @@ function Navbar() {
           <span id="logo-name">قندوو</span>
           <img src={logo} alt="لوگو قندوو" id="logo-img"></img>
         </div>
+
         <div className="nav-item-container">
           <ul id="menu-items">
             <li>
@@ -26,10 +30,21 @@ function Navbar() {
             </li>
           </ul>
         </div>
-        <div className="serch-bar-container">
-          <button id="search-button" type="button">
-            <FiSearch size={22} id="search-icon" />
+
+        <div className={`serch-bar-container ${isSearchOpen ? "open" : ""}`}>
+          <button
+            id="search-button"
+            type="button"
+            onClick={() => setIsSearchOpen(!isSearchOpen)}
+          >
+            <FiSearch id="search-icon" />
           </button>
+
+          <input
+            type="text"
+            id="search-input"
+            placeholder="جست وجو در محصولات ..."
+          />
         </div>
       </nav>
     </section>
