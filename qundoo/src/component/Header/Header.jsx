@@ -1,11 +1,14 @@
-import "./Header.css"
-import Navbar from "./Navbar";
+import "./Header.css";
+import Navbar from "./Navbar/Navbar";
+import Banner from "./Banner/Banner";
 
 function Header() {
-    return (
-        <Navbar/>
-        
-    );
+  return (
+    <header className="header">
+      <Navbar />
+      <Banner />
+    </header>
+  );
 }
 
 export default Header;

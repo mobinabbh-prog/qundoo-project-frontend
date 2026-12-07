@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { FiSearch } from "react-icons/fi";
 import "./Navbar.css";
-import logo from "../../assets/images/logo.png";
+import logo from "../../../assets/images/logo.png";
 
 function Navbar() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
