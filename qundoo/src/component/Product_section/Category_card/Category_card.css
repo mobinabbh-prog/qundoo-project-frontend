@@ -1,0 +1,83 @@
+/* Category Section */
+
+.category-section {
+  width: 304px;
+  height: 304px;
+
+  background-color: rgba(243, 233, 215, 1);
+  border-radius: 40px;
+
+  cursor: pointer;
+}
+
+/* Main Container */
+
+#category-main-container {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* Category Image */
+
+.category-img {
+  width: 240px;
+  height: 194.87px;
+
+  margin-top: 20px;
+
+  transition:
+    width 200ms ease-in-out,
+    height 200ms ease-in-out,
+    margin-top 200ms ease-in-out;
+
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.category-img img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  display: block;
+}
+
+/* Category Name */
+
+.category-name {
+  width: 272px;
+  height: 48px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.category-name h2 {
+  width: 100%;
+  margin: 0;
+
+  font-family: "A Iranian Sans", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22.4px;
+  line-height: 26px;
+
+  text-align: center;
+  color: #563b2d;
+}
+
+/* Hover Animation */
+
+.category-section:hover .category-img {
+  width: 258px;
+  height: 210.46px;
+  margin-top: 15px;
+}
