@@ -1,0 +1,116 @@
+/* About Us Section */
+
+#About_us {
+  width: 100%;
+  height: 724px;
+  margin: 0 auto;
+  border-radius: 40px;
+  box-sizing: border-box;
+}
+
+#About_us_container {
+  width: 100%;
+  height: 100%;
+
+  background-image: url(../../assets/images/about-us-background.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 40px;
+  box-sizing: border-box;
+  padding-top: 18px;
+}
+
+/* Title */
+
+#About_us_titel {
+  width: 46.46vw;
+  height: 93px;
+
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+#About_us_titel span {
+  font-family: "A Iranian Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-size: 49.6px;
+  line-height: 58px;
+
+  color: #563b2d;
+
+  text-align: center;
+}
+
+/* About Us Body */
+
+.About_us_body {
+  width: 91%;
+  height: 438px;
+
+  margin: 64px auto 0;
+
+  display: flex;
+  flex-direction: row;
+  direction: rtl;
+
+  justify-content: space-around;
+  align-items: flex-start;
+}
+
+/* Explain Text */
+
+#About_us_explain_text {
+  width: 533px;
+  height: 420px;
+}
+
+#About_us_explain_text p {
+  width: 100%;
+  height: 100%;
+
+  margin: 0;
+
+  font-family: "A Iranian Sans";
+  font-style: normal;
+  font-weight: 400;
+
+  font-size: 30.4px;
+  line-height: 62px;
+
+  text-align: right;
+  direction: rtl;
+
+  color: #563b2d;
+}
+
+/* Video */
+
+#About_us_vidoe {
+  width: 755px;
+  height: 438px;
+
+  background: rgba(117, 117, 117, 0.44);
+
+  box-shadow: 0px 8px 24px rgba(90, 56, 38, 0.12);
+
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+#About_us_vidoe video {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  border-radius: inherit;
+  object-fit: cover;
+}
