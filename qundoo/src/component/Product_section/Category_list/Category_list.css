@@ -1,11 +1,69 @@
+/* Main Section */
 #category_list_section {
   width: 100%;
   padding: 40px 0;
 }
 
-#category_list_container {
+/* Wrapper */
+.category_list_wrapper {
   width: 92%;
   margin: 0 auto;
+
+  position: relative;
+}
+
+/* Arrow Buttons */
+.category_list_wrapper button {
+  width: 40px;
+  height: 40px;
+
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background-color: #492000d3;
+  cursor: pointer;
+}
+
+/* Button Positions */
+.right_scroll_button {
+  right: -20px;
+}
+
+.left_scroll_button {
+  left: -20px;
+}
+
+/* Arrow Icons */
+.flash_icon {
+  font-size: 24px;
+  color: #fbfcfc;
+
+  transition: transform 0.2s ease;
+}
+
+/* Hover */
+.category_list_wrapper button:hover {
+  background-color: #b99a7beb;
+}
+
+.category_list_wrapper button:hover .flash_icon {
+  transform: scale(1.15);
+  color: #331600;
+}
+
+/* Category Container */
+#category_list_container {
+  width: 100%;
+  margin: 0;
 
   display: flex;
   flex-direction: row;
