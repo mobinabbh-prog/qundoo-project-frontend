@@ -1,0 +1,21 @@
+#category_list_section {
+  width: 100%;
+  padding: 40px 0;
+}
+
+#category_list_container {
+  width: 92%;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: safe center;
+  flex-wrap: nowrap;
+
+  gap: 50px;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scrollbar-width: none;
+}
