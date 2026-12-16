@@ -3,11 +3,11 @@ import { FiSearch } from "react-icons/fi";
 import "./Navbar.css";
 import logo from "../../../assets/images/logo.png";
 
-function Navbar() {
+function Navbar({ varient = "overlay" }) {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
 
   return (
-    <section id="navbar">
+    <section id="navbar" className={`navbar--${varient}`}>
       <nav>
         <div className="navbar-logo">
           <span id="logo-name">قندوو</span>

@@ -73,6 +73,7 @@
 .product-name-container {
   width: auto;
   height: 28px;
+  min-width: 0;
 
   display: flex;
   align-items: center;
@@ -80,7 +81,7 @@
 
   letter-spacing: -3px;
 
-  flex-shrink: 0;
+  flex-shrink: 1;
 }
 
 #product-name {
@@ -93,28 +94,43 @@
   text-align: center;
 
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
   margin: 0;
 }
-
 /* Categories are displayed on the search page. */
 .product-category-container {
-  width: 38px;
+  width: fit-content;
+  max-width: 40%;
   height: 26px;
 
   display: flex;
   align-items: center;
   justify-content: center;
-  flex-shrink: 0;
+
+  padding: 2px 8px;
+  box-sizing: border-box;
+
+  flex-shrink: 1;
+  min-width: 0;
 
   background-color: #e7d8c2;
   border-radius: 16px;
 }
+
 #product-category {
+  margin: 0;
+
   font-family: "Lalezar";
   font-size: 14px;
   font-weight: bold;
-  line-height: 28px;
+  line-height: 22px;
 
   color: #563b2d;
   text-align: center;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
