@@ -1,6 +1,7 @@
 import "./Category_card.css";
 
 function Category_card({ category, on_select_category }) {
+  console.log(category.imageUrl);
   return (
     <section
       className="category-section"
@@ -17,5 +18,4 @@ function Category_card({ category, on_select_category }) {
     </section>
   );
 }
-
 export default Category_card;
