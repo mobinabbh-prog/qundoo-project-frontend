@@ -3,7 +3,7 @@ import "./Category_list.css";
 import Category_card from "../Category_card/Category_card";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 
-function Category_list({ category_list }) {
+function Category_list({ category_list, on_select_category }) {
   const category_list_ref = useRef(null);
 
   const [show_right_button, set_show_right_button] = useState(false);
@@ -66,9 +66,21 @@ function Category_list({ category_list }) {
           ref={category_list_ref}
           onScroll={check_scroll_button}
         >
-          {category_list.map((category) => {
-            return <Category_card key={category.id} category={category} />;
-          })}
+          {category_list.length > 0 ? (
+            category_list.map((category) => {
+              return (
+                <Category_card
+                  key={category.id}
+                  category={category}
+                  on_select_category={on_select_category}
+                />
+              );
+            })
+          ) : (
+            <p className="empty">
+             هیچ دسته بندی یافت نشد!
+            </p>
+          )}
         </div>
         {show_left_button && (
           <button className="left_scroll_button" onClick={scroll_left}>

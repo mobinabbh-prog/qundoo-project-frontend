@@ -1,8 +1,11 @@
 import "./Category_card.css";
 
-function Category_card({ category }) {
+function Category_card({ category, on_select_category }) {
   return (
-    <section className="category-section">
+    <section
+      className="category-section"
+      onClick={() => on_select_category(category.id)}
+    >
       <div id="category-main-container">
         <div className="category-img">
           <img src={category.imageUrl} alt={category.title} />

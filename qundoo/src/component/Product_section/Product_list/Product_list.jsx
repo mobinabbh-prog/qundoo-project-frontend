@@ -68,9 +68,15 @@ function Product_list({ product_list }) {
           ref={product_list_ref}
           onScroll={check_scroll_button}
         >
-          {product_list.map((product) => {
-            return <Product_card key={product.id} product={product} />;
-          })}
+          {(product_list.length > 0 && product_list!=null) ? (
+            product_list.map((product) => {
+              return <Product_card key={product.id} product={product} />;
+            })
+          ) : (
+            <p className="empty">
+              <span>هنوز محصولی برای این دسته‌بندی ثبت نشده.</span>
+            </p>
+          )}
         </div>
 
         {show_left_button && (
