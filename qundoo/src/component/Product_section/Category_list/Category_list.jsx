@@ -55,6 +55,7 @@ function Category_list({ category_list, on_select_category }) {
 
   return (
     <section id="category_list_section">
+      <h2 className="home-section-title">دسته‌بندی محصولات</h2>
       <div className="category_list_wrapper">
         {show_right_button && (
           <button className="right_scroll_button" onClick={scroll_rigth}>
@@ -77,9 +78,7 @@ function Category_list({ category_list, on_select_category }) {
               );
             })
           ) : (
-            <p className="empty">
-             هیچ دسته بندی یافت نشد!
-            </p>
+            <p className="empty-massege">هیچ دسته بندی یافت نشد!</p>
           )}
         </div>
         {show_left_button && (

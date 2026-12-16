@@ -1,6 +1,6 @@
 /* Main Section */
 #category_list_section {
-  margin: 5% auto;
+  margin: 0% auto;
   width: 100%;
   padding: 40px 0;
 }
@@ -78,17 +78,17 @@
 
   scrollbar-width: none;
 }
-.empty {
-  display: flex;
-  flex-direction: column;
-  width: 30%;
-  text-align: center;
-  padding: 40px 20px;
-  color: #563b2d;
-  background-color: #f8e2c9;
-  border-radius: 40px;
-
+.home-section-title {
   font-family: "Lalezar";
-  font-weight: normal;
-  font-size: 20px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -2px;
+
+  color: #563b2d;
+
+  margin-bottom: 40px;
+
+  text-align: center;
+  text-decoration: underline #51322296;
+  text-underline-offset: 10px;
 }

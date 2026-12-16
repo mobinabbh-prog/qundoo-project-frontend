@@ -1,6 +1,9 @@
 * {
   box-sizing: border-box;
 }
+.product-card {
+  flex-shrink: 0;
+}
 
 .product-card--home {
   width: 288px;

@@ -18,6 +18,21 @@ body {
   min-height: 100vh;
   src: url(./assets/font/A-Iranian-Sans/);
 }
+/* when product_list or category_list is empty */
+.empty-massege {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  text-align: center;
+  padding: 40px 20px;
+  color: #563b2d;
+  background-color: #f8e2c9;
+  border-radius: 40px;
+
+  font-family: "Lalezar";
+  font-weight: normal;
+  font-size: 20px;
+}
 /* fonts */
 @font-face {
   font-family: "A Iranian Sans";
