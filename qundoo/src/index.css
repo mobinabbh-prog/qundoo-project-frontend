@@ -16,13 +16,14 @@ body {
 }
 #root {
   min-height: 100vh;
-  src: url(./assets/font/A-Iranian-Sans/);
 }
 /* when product_list or category_list is empty */
 .empty-massege {
   display: flex;
   flex-direction: column;
-  width: 30%;
+  width: fit-content;
+  max-width: 50%;
+  flex-shrink: 1;
   text-align: center;
   padding: 40px 20px;
   color: #563b2d;
@@ -33,6 +34,38 @@ body {
   font-weight: normal;
   font-size: 20px;
 }
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+
+  padding: 40px 0;
+
+  color: #563b2d;
+  font-family: "Lalezar";
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.loading-spinner {
+  width: 24px;
+  height: 24px;
+
+  border: 3px solid #eadfd1;
+  border-top-color: #9b6848;
+  border-radius: 50%;
+
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 /* fonts */
 @font-face {
   font-family: "A Iranian Sans";

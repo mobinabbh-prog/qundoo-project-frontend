@@ -1,10 +1,28 @@
 import { useState } from "react";
 import { FiSearch } from "react-icons/fi";
+import { useNavigate, Link } from "react-router-dom";
+
 import "./Navbar.css";
 import logo from "../../../assets/images/logo.png";
 
+
+
 function Navbar({ varient = "overlay" }) {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+
+  const navigate = useNavigate();
+  const [searchText, setSearchText] = useState("");
+
+  // function for get search_text and go to search page
+  const handleSearch = (e) => {
+    e.preventDefault();
+
+    const query = searchText.trim();
+
+    if (!query) return;
+
+    navigate(`/search?q=${encodeURIComponent(query)}`);
+  };
 
   return (
     <section id="navbar" className={`navbar--${varient}`}>
@@ -31,7 +49,10 @@ function Navbar({ varient = "overlay" }) {
           </ul>
         </div>
 
-        <div className={`serch-bar-container ${isSearchOpen ? "open" : ""}`}>
+        <form
+          className={`serch-bar-container ${isSearchOpen ? "open" : ""}`}
+          onSubmit={handleSearch}
+        >
           <button
             id="search-button"
             type="button"
@@ -44,8 +65,10 @@ function Navbar({ varient = "overlay" }) {
             type="text"
             id="search-input"
             placeholder="جست وجو در محصولات ..."
+            value={searchText}
+            onChange={(e) => setSearchText(e.target.value)}
           />
-        </div>
+        </form>
       </nav>
     </section>
   );

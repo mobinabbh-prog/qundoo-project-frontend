@@ -1,9 +1,9 @@
-
 /* Search Page */
 
 #search_page {
   width: 100%;
   min-height: 100vh;
+  height: auto;
 
   display: flex;
   flex-direction: column;
@@ -43,7 +43,7 @@
 
   padding: 18px 24px;
 
-  background: #F3E9D7;
+  background: #f3e9d7;
   border-radius: 24px;
 
   box-sizing: border-box;
@@ -51,14 +51,28 @@
 
 .search_result_title h1 {
   font-family: "Lalezar";
-  font-style:normal;
-  font-weight: bold;
+  font-style: normal;
+  font-weight: 550;
   font-size: 22px;
   line-height: 41px;
   letter-spacing: -1px;
 
   text-align: right;
-  color: #563B2D;
+  color: #563b2d;
+}
+.search-result-count {
+  width: fit-content;
+  max-width: 30%;
+
+  margin-inline-start: auto;
+
+  padding: 2px 8px;
+
+  background-color: #e7d8c2;
+  color: #563b2d;
+  border-radius: 40px;
+  text-align: center;
+  white-space: nowrap;
 }
 
 /* Product Grid */
@@ -72,7 +86,7 @@
   gap: 24px;
 
   box-sizing: border-box;
-  margin-bottom:5%;
+  margin-bottom: 5%;
 }
 
 /* Responsive */
