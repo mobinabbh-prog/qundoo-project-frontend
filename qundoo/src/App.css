@@ -1,9 +1,18 @@
 * {
   box-sizing: border-box;
 }
+
+html {
+  min-height: 100%;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: sans-serif;
+  font-family: "A Iranian Sans", sans-serif;
   direction: rtl;
+}
+
+#root {
+  min-height: 100vh;
 }
