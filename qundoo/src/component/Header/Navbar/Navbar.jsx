@@ -5,8 +5,6 @@ import { useNavigate, Link } from "react-router-dom";
 import "./Navbar.css";
 import logo from "../../../assets/images/logo.png";
 
-
-
 function Navbar({ varient = "overlay" }) {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
 
@@ -44,7 +42,7 @@ function Navbar({ varient = "overlay" }) {
               <a href="">درباره ما</a>
             </li>
             <li>
-              <a href="">تماس با ما </a>
+              <a href="/contact_us">تماس با ما </a>
             </li>
           </ul>
         </div>
