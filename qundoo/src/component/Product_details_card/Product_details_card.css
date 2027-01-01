@@ -1,0 +1,181 @@
+
+/* Product Details Card */
+
+#product_details_container {
+  width: 91%;
+  max-width: 1700px;
+  aspect-ratio: 1312 / 560;
+  box-sizing: border-box;
+
+  border: 1.5px solid  #563b2d;
+  border-radius: clamp(20px, 2.44vw, 32px);
+
+  direction: rtl;
+  position: relative;
+
+  margin: 169px auto 0;
+}
+
+/* Product Image */
+
+#product_img {
+  position: absolute;
+
+  width: 32.012%;
+  height: 68.571%;
+
+  right: 8.765%;
+  top: 15.714%;
+
+  border-radius: clamp(12px, 1.83vw, 24px);
+  overflow: hidden;
+}
+
+#product_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Category */
+
+#categori_name {
+  position: absolute;
+
+  width: 6.936%;
+  height: 7.321%;
+
+  right: 42.149%;
+  top: 15.714%;
+
+  background: #ebe0d2;
+  border-radius: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: "Lalezar";
+  font-weight: bold;
+  font-size: clamp(11px, 1.22vw, 16px);
+  color: #563b2d;
+}
+
+/* Product Name */
+
+#product_name {
+  position: absolute;
+
+  width: 32.393%;
+
+  right: 42.302%;
+  top: 27.321%;
+
+  font-family: "Lalezar";
+  font-size: clamp(19px, 2.44vw, 32px);
+  line-height: 1.5625;
+  font-weight: bold;
+
+  text-align: right;
+  color: #563b2d;
+}
+
+/* Short Description */
+
+#short_description {
+  position: absolute;
+
+  width: 32.393%;
+
+  right: 42.302%;
+  top: 37.5%;
+
+  font-family: "Lalezar";
+  font-size: clamp(11px, 1.34vw, 17.6px);
+  line-height: 1.59;
+  font-weight: bolder;
+
+  text-align: right;
+  color: #8a7c74;
+}
+
+/* Long Description */
+
+#long_description {
+  position: absolute;
+
+  width: 40.93%;
+
+  right: 42.302%;
+  top: 45.357%;
+
+  font-family: "Lalezar";
+  font-size: clamp(11px, 1.34vw, 17.6px);
+  line-height: 1.59;
+  font-weight: 700;
+
+  text-align: right;
+  color: #ca7016;
+}
+
+/* Divider */
+
+.product-divider {
+  position: absolute;
+
+  width: 49.085%;
+  height: 2px;
+
+  right: 42.454%;
+  top: 65.464%;
+
+  background: #8a7c74;
+}
+
+/* Average Rating */
+
+.avg_rating_container {
+  position: absolute;
+
+  width: 15.244%;
+  height: 14.286%;
+
+  right: 42.149%;
+  top: 68.75%;
+
+  background: #ebe0d2;
+  border-radius: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-direction: column;
+  gap: 0;
+  font-family: "Lalezar";
+
+  color: #563b2d;
+}
+
+.avg_rating_container span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  font-size: clamp(17px, 2.2vw, 28.8px);
+  line-height: 1.39;
+}
+
+.avg_rating_container h2 {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.avg_rating_container h4 {
+  margin: 0;
+  font-size: clamp(11px, 1.37vw, 18px);
+  line-height: 1.39;
+}

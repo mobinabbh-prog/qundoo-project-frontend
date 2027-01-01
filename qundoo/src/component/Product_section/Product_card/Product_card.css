@@ -2,7 +2,11 @@
   box-sizing: border-box;
 }
 .product-card {
+  display: block;
   flex-shrink: 0;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
 }
 
 .product-card--home {

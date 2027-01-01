@@ -49,7 +49,6 @@ function Home() {
     async function load_product() {
       try {
         set_is_loading_products(true);
-
         const data = await getProductsByCategory(select_category_id);
         set_filter_product_list(data.items);
       } catch (error) {
